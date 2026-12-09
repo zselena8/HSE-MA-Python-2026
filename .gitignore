@@ -46,3 +46,10 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+
+
+# Локальные базы данных ДЗ-4
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
